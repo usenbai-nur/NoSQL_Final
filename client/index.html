@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>BookStore — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand">📚 BookStore</div>
+    <div class="searchBar">
+      <input id="q" placeholder="Search books by title or author..." onkeydown="if(event.key==='Enter') loadCatalog()">
+      <button class="iconBtn" onclick="loadCatalog()">Search</button>
+    </div>
+    <div class="actions">
+      <a href="cart.html" class="iconBtn">Cart</a>
+      <a href="login.html" class="iconBtn">Login</a>
+      <a href="admin.html" class="iconBtn">Admin</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Featured books</h1>
+    <div id="booksContainer" class="grid"></div>
+  </main>
+
+  <footer class="footer">
+    <div>Contact: bookstore@example.com • Tel: +7 700 000 0000</div>
+    <div style="margin-top:6px;font-size:.9rem;opacity:.9">University project — Advanced Databases (NoSQL)</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

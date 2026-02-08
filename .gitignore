@@ -1,0 +1,9 @@
+# Node modules
+node_modules/
+
+# Local environment variables
+backend/.env
+
+# Editor folders
+.vscode/
+.DS_Store

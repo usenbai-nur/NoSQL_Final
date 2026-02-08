@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Admin</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header"><div class="brand">📚 Admin</div><nav><a href="index.html">Home</a></nav></header>
+
+  <main class="container">
+    <h2>Admin panel</h2>
+    <div class="adminPanel">
+      <div class="card small">
+        <h3>Create book</h3>
+        <input id="title" class="input" placeholder="Title">
+        <input id="author" class="input" placeholder="Author">
+        <input id="price" class="input" placeholder="Price" type="number">
+        <input id="stock" class="input" placeholder="Stock" type="number">
+        <button class="button" onclick="adminCreateBook()">Create</button>
+      </div>
+      <div id="booksList" class="card small">
+        <h3>Books</h3>
+        <div id="booksAdmin">Loading...</div>
+      </div>
+      <div id="orders" class="card small">
+        <h3>Orders</h3>
+        <div id="ordersList">Loading...</div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">Admin area — for demo only</footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
