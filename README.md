@@ -19,17 +19,3 @@ A simple bookstore demo application (Node/Express + MongoDB + vanilla JS front-e
 ## Project structure
 - `backend/` — Express app, routes, models
 - `client/` — static frontend pages and JS
-
-## Notes & fixes made
-- Added `Book` text index (title, author, description) and `Order` index for `user, createdAt`.
-- Changed `GET /api/books` to return pagination metadata: `{ items, total, page, pages }`.
-- Implemented order creation using MongoDB transaction (uses replica set in production).
-- Added central error handler and express-validator for key routes.
-- Added `.env.example` and `.gitignore` (do not commit your `.env`).
-- Added admin UI to view, edit, delete books and pagination on catalog.
-
-## What to include for defense
-- `backend/models` schemas (Book, Order, User)
-- Example aggregation pipelines in `backend/routes/analytics.js`
-- Index justification: text index for search and compound indexes for common queries
-- Implementation notes: atomic order + stock decrement via transaction
